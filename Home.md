@@ -24,6 +24,24 @@ on bulk searching the emails.
 
    b. The color must be a valid html color, the basics should work (red, black, yellow), I haven't test other colors.
 
- 
+3. Set the wikileak start and end ID's you want to search through.
+
+4. Click Search!
+
+### Technicals
+
+This is set up to run against the podesta emails. The default url is in App Settings. I haven't done testing
+on anything else.
+
+The cache and result file names match the emailid.
+
+Attachments are not implemented yet.
+
+**It's vaporware. **
+
+This is **NOT** an enterprise level app. It's just a brain dump of code to get through these emails. 
+
+
+
 
  
