@@ -2,9 +2,9 @@
 
 This is a modded version of the original project to focus on bulk searching the emails.
 
-Source Code
+[Source Code](https://github.com/defiancedev/Wikileaks)
 
-Setting Up
+### Setting Up
 
 Get a valid email cache! It will make the app MUCH faster and will save wikileaks on bandwidth.
 
@@ -12,7 +12,7 @@ Here is a starter pack for now. Wikileak cache
 
 Add the cache to the cache folder. The cache folder can be located via the App Settings tab. By default it should be located where the app was installed and within the directory App_Data\Cache.
 
-Using
+### Using
 
 Click "App Settings" tab and make sure those are to you're liking.
 
@@ -26,7 +26,9 @@ Set the wikileak start and end ID's you want to search through.
 
 Click Search!
 
-Technicals
+### Technicals
+
+This is a wpf app written in c#. You can download a free edition of Visual Studio [here](https://www.visualstudio.com/vs/community/) 
 
 This is set up to run against the podesta emails. The default url is in App Settings. I haven't done testing on anything else.
 
