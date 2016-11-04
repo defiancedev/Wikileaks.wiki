@@ -8,7 +8,7 @@ This is a modded version of the original project to focus on bulk searching the 
 
 Get a valid email cache! It will make the app MUCH faster and will save wikileaks on bandwidth.
 
-Here is a starter pack for now. Wikileak cache
+[Here is a starter pack for now. Wikileak cache](https://mega.nz/#!5YwzXLKK!-9FFws27Ywpwm8rfWBjO0TJZwz2Fcz7HZnfE0T_Qd-g)
 
 Add the cache to the cache folder. The cache folder can be located via the App Settings tab. By default it should be located where the app was installed and within the directory App_Data\Cache.
 
