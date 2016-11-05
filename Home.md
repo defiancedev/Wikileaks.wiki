@@ -1,4 +1,4 @@
-## Welcome to the Wikileaks wiki!
+## Welcome to the Wikileaks search app.
 
 This is a modded version of the original project to focus on bulk searching the emails.
 
