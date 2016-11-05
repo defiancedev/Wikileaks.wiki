@@ -30,7 +30,8 @@ Click Search!
 
 This is a wpf app written in c#. You can download a free edition of Visual Studio [here](https://www.visualstudio.com/vs/community/) 
 
-This is set up to run against the podesta emails. The default url is in App Settings. I haven't done testing on anything else.
+The email search is set up to run against the podesta emails. The default url is in App Settings. 
+Basically it downloads the .eml file to the cache and does a search against full contents of the email, including attachments. NOTE: It won't find anything inside .zip attachments since a zip file 'encodes' the content.
 
 The cache and result file names match the emailid.
 
