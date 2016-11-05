@@ -35,8 +35,5 @@ Basically it downloads the .eml file to the cache and does a search against full
 
 The cache and result file names match the emailid.
 
-Attachments are not implemented yet.
+To me this is vaporware. Not my best work, 100% inspiration 0 planning. I just started dumping code as it came to me #SpiritCoding! ;D 
 
-*It's vaporware. *
-
-This is NOT an enterprise level app. It's just a brain dump of code to get through these emails.
